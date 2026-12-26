@@ -1,0 +1,135 @@
+mod	pantalla	original	espanol
+jujutsuslop	AdvancedJujutsuScreen	ABILITY WHEEL	RUEDA DE HABILIDADES
+jujutsuslop	AdvancedJujutsuScreen	ABILITY WIDGET	WIDGET DE HABILIDADES
+jujutsuslop	AdvancedJujutsuScreen	Ability Widget	Widget de habilidades
+jujutsuslop	AdvancedJujutsuScreen	Advanced Technique Points	Puntos de técnica avanzada
+jujutsuslop	AdvancedJujutsuScreen	EXP Pts:	Pts. EXP:
+jujutsuslop	AdvancedJujutsuScreen	Experience points	Puntos de experiencia
+jujutsuslop	AdvancedJujutsuScreen	GEarned through Reputation. Spend them on available advanced techniques.	Ganados con reputación. Gástalos en las técnicas avanzadas disponibles.
+jujutsuslop	AdvancedJujutsuScreen	PERSONAL OBSERVATORY	OBSERVATORIO PERSONAL
+jujutsuslop	AdvancedJujutsuScreen	POINT EXCHANGE	INTERCAMBIO DE PUNTOS
+jujutsuslop	AdvancedJujutsuScreen	oThe Experience-earned training-point balance shared with CE Fundamentals. Defense purchases spend this balance.	El saldo de puntos de entrenamiento ganados con experiencia, compartido con Fundamentos de EC. Las compras de defensa gastan este saldo.
+jujutsuslop	CsmAbilityScreen	Coffin Rain	Lluvia de Ataúdes
+jujutsuslop	CsmAbilityScreen	Coil Crush	Aplastamiento Espiral
+jujutsuslop	CsmAbilityScreen	Cursed Buds	Brotes Malditos
+jujutsuslop	CsmAbilityScreen	Cursed Speech	Habla Maldita
+jujutsuslop	CsmAbilityScreen	Dragon Breath	Aliento de Dragón
+jujutsuslop	CsmAbilityScreen	Flower Field	Campo de Flores
+jujutsuslop	CsmAbilityScreen	MAXIMUM: UZUMAKI	MÁXIMO: UZUMAKI
+jujutsuslop	CsmAbilityScreen	No abilities discovered.	No se han descubierto habilidades.
+jujutsuslop	CsmAbilityScreen	No extracts remain.	No quedan extractos.
+jujutsuslop	CsmAbilityScreen	RIKA'S VAULT	BÓVEDA DE RIKA
+jujutsuslop	CsmAbilityScreen	Rika's Vault	Bóveda de Rika
+jujutsuslop	CsmAbilityScreen	Rika's vault is empty.	La bóveda de Rika está vacía.
+jujutsuslop	CsmAbilityScreen	SPIRIT ABILITIES	HABILIDADES ESPIRITUALES
+jujutsuslop	CsmAbilityScreen	Scale Barrage	Andanada de Escamas
+jujutsuslop	CsmAbilityScreen	Sky Dive	Caída Libre
+jujutsuslop	CsmAbilityScreen	Spirit Abilities	Habilidades espirituales
+jujutsuslop	CsmAbilityScreen	TECHNIQUES OF THE CURSE	TÉCNICAS DE LA MALDICIÓN
+jujutsuslop	CsmAbilityScreen	THE QUEEN OF CURSES	LA REINA DE LAS MALDICIONES
+jujutsuslop	CsmAbilityScreen	UZUMAKI EXTRACTS	EXTRACTOS UZUMAKI
+jujutsuslop	CsmAbilityScreen	Using it spends all	Usarla gasta todos
+jujutsuslop	CsmAbilityScreen	Uzumaki Extracts	Extractos Uzumaki
+jujutsuslop	CsmAbilityScreen	Wood Ball	Bola de Madera
+jujutsuslop	CsmAbilityScreen	each used once	cada uno usado una vez
+jujutsuslop	CsmAbilityScreen	extracts torn from	extractos arrancados de
+jujutsuslop	CsmAbilityScreen	is ready.	está lista.
+jujutsuslop	CsmAbilityScreen	kept by Rika	guardado por Rika
+jujutsuslop	CsmAbilityScreen	spent when used	se gasta al usarse
+jujutsuslop	CsmAbilityScreen	technique kept forever	técnica guardada para siempre
+jujutsuslop	CsmAbilityScreen	techniques kept forever	técnicas guardadas para siempre
+jujutsuslop	CsmAbilityScreen	that spirit	ese espíritu
+jujutsuslop	CsmAbilityScreen	used once	usado una vez
+jujutsuslop	CsmTab	10-second cooldown	Enfriamiento de 10 segundos
+jujutsuslop	CsmTab	15 ATP	15 PTE
+jujutsuslop	CsmTab	2 ATP	2 PTE
+jujutsuslop	CsmTab	3-second duration	Duración de 3 segundos
+jujutsuslop	CsmTab	Adv. Tech Points:	Pts. téc. avanz.:
+jujutsuslop	CsmTab	Advanced Technique Points	Puntos de técnica avanzada
+jujutsuslop	CsmTab	Bottomless Reserve	Reserva sin fondo
+jujutsuslop	CsmTab	CE cost reduction	Reducción de coste de EM
+jujutsuslop	CsmTab	CURSED GUARD	GUARDIA MALDITA
+jujutsuslop	CsmTab	Cooldown reduction	Reducción de enfriamiento
+jujutsuslop	CsmTab	DECOY ESCAPE	ESCAPE SEÑUELO
+jujutsuslop	CsmTab	Deploy Rika to access her vault.	Despliega a Rika para acceder a su bóveda.
+jujutsuslop	CsmTab	Discard this spirit?  This cannot be undone.	¿Descartar este espíritu? Esto no se puede deshacer.
+jujutsuslop	CsmTab	ERika's vault and the Queen of Curses lie in her sanctum: RIKA, below.	La bóveda de Rika y la Reina de las Maldiciones están en su santuario: RIKA, abajo.
+jujutsuslop	CsmTab	GRANTED IN FULL	CONCEDIDO POR COMPLETO
+jujutsuslop	CsmTab	Give this spirit a name.	Ponle nombre a este espíritu.
+jujutsuslop	CsmTab	Guard HUD: Off	HUD de guardia: desactivado
+jujutsuslop	CsmTab	Guard HUD: On	HUD de guardia: activado
+jujutsuslop	CsmTab	HER GIFTS	SUS DONES
+jujutsuslop	CsmTab	Her vault lies in her sanctum.	Su bóveda está en su santuario.
+jujutsuslop	CsmTab	KVault access is permanently unlocked. Rika keeps your extracted techniques.	El acceso a la bóveda está desbloqueado para siempre. Rika guarda tus técnicas extraídas.
+jujutsuslop	CsmTab	LOOSED FROM THE MAW	LIBERADO DE LAS FAUCES
+jujutsuslop	CsmTab	Let Rika keep extracted techniques permanently. Without this, every extraction is one-time use.	Deja que Rika guarde las técnicas extraídas de forma permanente. Sin esto, cada extracción es de un solo uso.
+jujutsuslop	CsmTab	MAXIMUM: UZUMAKI	MÁXIMO: UZUMAKI
+jujutsuslop	CsmTab	Mark Unique	Marcar como único
+jujutsuslop	CsmTab	NMark this spirit as a Defensive Spirit, used by Cursed Guard and Decoy Escape.	Marca este espíritu como Espíritu Defensivo, usado por Guardia Maldita y Escape Señuelo.
+jujutsuslop	CsmTab	No Uzumaki extracts available.	No hay extractos Uzumaki disponibles.
+jujutsuslop	CsmTab	No spirits stored.	No hay espíritus guardados.
+jujutsuslop	CsmTab	None discovered yet.	Ninguno descubierto aún.
+jujutsuslop	CsmTab	Not Defensive	No defensivo
+jujutsuslop	CsmTab	Permanent Extractions	Extracciones permanentes
+jujutsuslop	CsmTab	RIKA ORIMOTO	RIKA ORIMOTO
+jujutsuslop	CsmTab	RIKA'S VAULT	BÓVEDA DE RIKA
+jujutsuslop	CsmTab	RMove up. Shift-click: to the top. The order here is the order of the ability seal.	Subir. Mayús+clic: al principio. El orden aquí es el orden del sello de habilidades.
+jujutsuslop	CsmTab	Reduces backstep to three charges.	Reduce el retroceso a tres cargas.
+jujutsuslop	CsmTab	Release this spirit. Permanent.	Libera este espíritu. Permanente.
+jujutsuslop	CsmTab	Remove this ability.	Quitar esta habilidad.
+jujutsuslop	CsmTab	Rename this ability.	Renombrar esta habilidad.
+jujutsuslop	CsmTab	Rika is deployed.	Rika está desplegada.
+jujutsuslop	CsmTab	Rika's Vault	Bóveda de Rika
+jujutsuslop	CsmTab	SUKUNA'S FINGERS	DEDOS DE SUKUNA
+jujutsuslop	CsmTab	Shared Energy	Energía compartida
+jujutsuslop	CsmTab	THE QUEEN OF CURSES	LA REINA DE LAS MALDICIONES
+jujutsuslop	CsmTab	UNIQUE SPIRIT	ESPÍRITU ÚNICO
+jujutsuslop	CsmTab	UZUMAKI EXTRACTS	EXTRACTOS UZUMAKI
+jujutsuslop	CsmTab	Uzumaki Extracts	Extractos Uzumaki
+jujutsuslop	CsmTab	WMove down. Shift-click: to the bottom. The order here is the order of the ability seal.	Bajar. Mayús+clic: al final. El orden aquí es el orden del sello de habilidades.
+jujutsuslop	CsmTab	Widget settings	Ajustes del widget
+jujutsuslop	CsmTab	rBackstep sends out a defensive spirit as you leap backward. The spirit briefly draws nearby enemies away from you.	El retroceso envía un espíritu defensivo cuando saltas hacia atrás. El espíritu atrae brevemente a los enemigos cercanos lejos de ti.
+jujutsuslop	CsmTab	use any, lose all	usa cualquiera, pierde todos
+jujutsuslop	CsmTab	vSplit one copy off this stack as a unique spirit that can be named, fed fingers, spared and made defensive. Permanent.	Separa una copia de este grupo como espíritu único que puede tener nombre, recibir dedos, ser perdonado y volverse defensivo. Permanente.
+jujutsuslop	CsmTab	xYour spirits are wrung into a single mass of cursed energy. A unique spirit's techniques can be torn out of it and kept.	Tus espíritus se exprimen en una sola masa de energía maldita. De un espíritu único se pueden arrancar sus técnicas y guardarlas.
+jujutsuslop	PointExchangeScreen	"Back to the Advanced Jujutsu menu.	"Volver al menú Jujutsu avanzado.
+jujutsuslop	PointExchangeScreen	"Receive as much as you can afford.	"Recibe todo lo que puedas pagar.
+jujutsuslop	PointExchangeScreen	< RETURN	< VOLVER
+jujutsuslop	PointExchangeScreen	>   RECEIVE	>   RECIBIR
+jujutsuslop	PointExchangeScreen	HAdvanced Jujutsu Points: earned with fame, spent on advanced techniques.	Puntos Jujutsu avanzados: se ganan con fama y se gastan en técnicas avanzadas.
+jujutsuslop	PointExchangeScreen	NBF Experience: earned by landing Black Flashes, spent on Black Flash upgrades.	Experiencia de Destello Negro: se gana al conectar Destellos Negros y se gasta en mejoras de Destello Negro.
+jujutsuslop	PointExchangeScreen	POINT EXCHANGE	INTERCAMBIO DE PUNTOS
+jujutsuslop	PointExchangeScreen	Point Exchange	Intercambio de puntos
+jujutsuslop	PointExchangeScreen	RATE  1 : 2	TASA  1 : 2
+jujutsuslop	PointExchangeScreen	RATE  2 : 1	TASA  2 : 1
+jujutsuslop	PointExchangeScreen	Reading your balances...	Leyendo tus saldos...
+jujutsuslop	PointExchangeScreen	Refinement Points: spent on Domain Refinement.	Puntos de refinamiento: se gastan en Refinamiento de Dominio.
+jujutsuslop	PointExchangeScreen	THE EXCHANGE WAS REFUSED	EL INTERCAMBIO FUE RECHAZADO
+jujutsuslop	PointExchangeScreen	YOU GIVE	DAS
+jujutsuslop	PointExchangeScreen	YOU RECEIVE	RECIBES
+jujutsuslop	PointExchangeScreen	You need at least 2	Necesitas al menos 2
+jujutsuslop	PointExchangeScreen	eRCT Experience: earned by healing with Reverse Cursed Technique, spent on RCT output and proficiency.	Experiencia de TMI: se gana curando con Técnica Maldita Inversa, y se gasta en rendimiento y dominio de TMI.
+jujutsuslop	TechniqueSelectionScreen	"Preview only. Nothing is assigned.	"Solo vista previa. No se asigna nada.
+jujutsuslop	TechniqueSelectionScreen	'No technique matches. Try another name.	'Ninguna técnica coincide. Prueba con otro nombre.
+jujutsuslop	TechniqueSelectionScreen	A HEAVENLY RESTRICTION	UNA RESTRICCIÓN CELESTIAL
+jujutsuslop	TechniqueSelectionScreen	A TECHNIQUE IS ENGRAVED IN THE BODY. REWRITE IT.	UNA TÉCNICA ESTÁ GRABADA EN EL CUERPO. REESCRÍBELA.
+jujutsuslop	TechniqueSelectionScreen	CLICK TO CONTINUE	HAZ CLIC PARA CONTINUAR
+jujutsuslop	TechniqueSelectionScreen	CLICK TO SKIP	HAZ CLIC PARA SALTAR
+jujutsuslop	TechniqueSelectionScreen	CURSED SPIRIT	ESPÍRITU MALDITO
+jujutsuslop	TechniqueSelectionScreen	Consumes one Cursed Technique Changer.	Consume un Cambiador de Técnica Maldita.
+jujutsuslop	TechniqueSelectionScreen	Creative: the changer is kept.	Creativo: el cambiador se conserva.
+jujutsuslop	TechniqueSelectionScreen	ENGRAVED IN YOU	GRABADA EN TI
+jujutsuslop	TechniqueSelectionScreen	ERASING THE INSCRIPTION	BORRANDO LA INSCRIPCIÓN
+jujutsuslop	TechniqueSelectionScreen	HOLD TO ENGRAVE	MANTÉN PARA GRABAR
+jujutsuslop	TechniqueSelectionScreen	HOLD TO PREVIEW	MANTÉN PARA VER
+jujutsuslop	TechniqueSelectionScreen	INNATE TECHNIQUE	TÉCNICA INNATA
+jujutsuslop	TechniqueSelectionScreen	KEEP HOLDING	SIGUE MANTENIENDO
+jujutsuslop	TechniqueSelectionScreen	NO INNATE TECHNIQUE REMAINS	NO QUEDA NINGUNA TÉCNICA INNATA
+jujutsuslop	TechniqueSelectionScreen	NOTHING ANSWERS.	NADA RESPONDE.
+jujutsuslop	TechniqueSelectionScreen	NOTHING IS ENGRAVED	NADA ESTÁ GRABADO
+jujutsuslop	TechniqueSelectionScreen	Search techniques or sorcerers	Busca técnicas o hechiceros
+jujutsuslop	TechniqueSelectionScreen	Search techniques, sorcerers	Busca técnicas, hechiceros
+jujutsuslop	TechniqueSelectionScreen	THE AWAKENING CHOSE	EL DESPERTAR ELIGIÓ
+jujutsuslop	TechniqueSelectionScreen	THE AWAKENING DECIDES	EL DESPERTAR DECIDE
+jujutsuslop	TechniqueSelectionScreen	THE CURSED TECHNIQUE CHANGER	EL CAMBIADOR DE TÉCNICA MALDITA
+jujutsuslop	TechniqueSelectionScreen	THE INSCRIPTION IS ERASED	LA INSCRIPCIÓN HA SIDO BORRADA
