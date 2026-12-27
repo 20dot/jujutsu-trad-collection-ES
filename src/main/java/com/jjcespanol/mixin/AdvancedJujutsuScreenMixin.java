@@ -30,5 +30,5 @@ public abstract class AdvancedJujutsuScreenMixin {
     private String jjcesp$sidebar(String s) { return jjcesp$tr(s); }
 
     @Inject(method = "specialTabLabel(I)Ljava/lang/String;", at = @At("RETURN"), cancellable = true)
-    private void jjcesp$special(CallbackInfoReturnable<String> cir) { cir.setReturnValue(jjcesp$tr(cir.getReturnValue())); }
+    private static void jjcesp$special(CallbackInfoReturnable<String> cir) { cir.setReturnValue(jjcesp$tr(cir.getReturnValue())); }
 }
