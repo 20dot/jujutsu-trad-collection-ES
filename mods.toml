@@ -1,0 +1,18 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "GPL-3.0-only"
+
+[[mods]]
+modId = "jjcesp"
+version = "1.0.0"
+displayName = "Traduccion JJC ES"
+description = '''
+Traducción al español (México y España) de los addons de Jujutsu Craft.
+'''
+
+[[dependencies.jjcesp]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
