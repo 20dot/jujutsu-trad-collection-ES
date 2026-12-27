@@ -21,6 +21,7 @@ dependencies {
 
 tasks.named('jar', Jar).configure {
     manifest.attributes([
+        'MixinConfigs'          : 'jjcesp.mixins.json',
         'Specification-Title'   : 'jjcesp',
         'Specification-Vendor' : 'jjcesp',
         'Specification-Version': '1',
