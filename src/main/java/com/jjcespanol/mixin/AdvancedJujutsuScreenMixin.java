@@ -9,7 +9,7 @@ import org.spongepowered.asm.mixin.injection.ModifyVariable;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 /** Traduce los textos de AdvancedJujutsuScreen (JujutsuSlop). */
-@Mixin(targets = "com.stovetoptoad.jujutsuslop.gui.AdvancedJujutsuScreen", remap = false)
+@Mixin(targets = "com.stovetoptoad.jujutsuslop.AdvancedJujutsuScreen", remap = false)
 public abstract class AdvancedJujutsuScreenMixin {
 
     private static final Map<String, String> JJC_ES = Map.ofEntries(
